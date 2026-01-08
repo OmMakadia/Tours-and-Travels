@@ -1,0 +1,6 @@
+Project Name: Tours and Travels
+
+Current Status:
+The project is under active development.
+Basic UI and structure are completed.
+Further enhancements are planned.
