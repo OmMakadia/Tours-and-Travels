@@ -1,0 +1,8 @@
+Changelog v1.0.0
+
+- Initial project setup
+- Added basic pages
+- Implemented navigation layout
+- Uploaded project to GitHub
+git add filename.txt
+git commit -m "Add <meaningful message>"
