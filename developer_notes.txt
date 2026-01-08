@@ -1,0 +1,6 @@
+Developer Notes:
+
+- Keep code modular
+- Improve responsiveness
+- Follow clean folder structure
+- Optimize assets for performance
