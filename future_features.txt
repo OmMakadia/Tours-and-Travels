@@ -1,0 +1,7 @@
+Planned Features:
+
+1. Online tour booking
+2. Payment gateway integration
+3. Admin dashboard
+4. User authentication
+5. Improved UI and UX
